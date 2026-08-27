@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Radio Canada Big", sans-serif;
+    list-style: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+
+:root{
+    --bg-color: #f3f3f3;
+    --main-color: #11212D;
+    --text-color: #06141B;
+    --second-color: #181e22;
+    --other-color: #4A5c6A;
+    --big-font: 5rem;
+    --hz-font: 2.3rem;
+}
+
+body{
+    color: var(--text-color);
+    background: var(--bg-color);
+
+}
+
+.navbar a{
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 400;
+    margin: 10px 22px;
+    transition: all .50s ease;
+    display: flex;
+}
+.navbar a:hover{
+    color: #06141B;
+}
+
+.h-icons{
+    display: flex;
+    padding-right: 3%;
+}
+
+.h-icons i{
+    font-size: 25px;
+    color: var(--text-color);
+    margin-left: 20px;
+    transition: all .50s ease;
+    text-decoration: none;
+}
+.h-icons i:hover{
+    transform: translateY(-4px);
+    color: var(--main-color);
+
+}
+.h-icons a{
+    text-decoration: none;
+}
+
+.carousel-item img{
+    height: 80%;
+    object-fit: cover;
+}
+
+.img-text{
+    margin-top: 10%;
+    text-align: center;
+}
+
+.img-text h2{
+    font-size: 3rem;
+    font-weight: bold;
+    color: #06141B; /* Change to your desired font color */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Adds shadow */
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between; 
+    gap: 1rem;
+    flex-wrap: wrap; 
+    display: flex;
+    margin: 0 2rem; 
+    margin-left: 12%;
+    margin-right: 10%;
+    margin-top: 5%;
+}
+
+.card {
+    flex: 1 1 10rem; 
+}
+
+.about-us{
+    margin-top: 15%;
+}
+
+
+.info-table ul{
+    margin-top: 35%;
+}
+
+.info-table ul h2{
+    font-weight: 400;
+    font-style: bold;
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(39, 52, 77, 0.3); /* Adds shadow */
+    margin-right: 10%;
+}
+
+.left-image img{
+    height: 60%;
+    margin-left: 30%;
+    box-shadow: 0 0 10px 5px rgba(229, 231, 238, 0.904);
+}
+
+.card-container a{
+    background-color: #06141B; /* Set button background color */
+    color: white; /* Set button text color */
+    padding: 10px 20px; /* Adjust padding as needed */
+    border: none; /* Remove button border */
+    border-radius: 5px; /* Apply rounded corners to button */
+    cursor: pointer; /* Change cursor to pointer on hover */
+}
+
+.card-container a:hover{
+    background-color: #4A5c6A; 
+}
+
+.footer {
+    background-color: #06141B; /* Set the background color */
+    color: #fff; /* Set the text color */
+    padding: 20px; /* Add padding for spacing */
+    text-align: center; /* Align text to the center */
+}
+.nav-item{
+    position: relative;
+    display: inline;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    z-index: 1;
+}
+
+.nav-item:hover .dropdown-content {
+    display: inline; 
+}
+
+.dropdown-content a:hover {
+    background-color: #7fc9eb;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #7fc9eb;
+}
+
+.signup-box {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.signup-box .user-icon {
+    font-size: 20px;
+}
+
+.signup-text {
+    font-size: 16px;
+}
+
+.form-section {
+    flex: 1;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-section h1 {
+    margin-top: 200px;
+    margin-bottom: 0.5em;
+}
+
+.form-section p {
+    margin-bottom: 1em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+}
+
+form input, form button {
+    margin-bottom: 1em;
+    padding: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #555;
+}

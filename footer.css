@@ -1,0 +1,95 @@
+footer {
+    background-color: #f8f8f8;
+    color: #333;
+    padding: 20px 0;
+}
+
+.footer-top {
+    background-color: #11212D;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.connect, .newsletter, .mobile-app {
+    flex: 1;
+    margin: 10px;
+}
+
+.connect p, .newsletter p, .mobile-app p {
+    font-weight: bold;
+}
+
+.social-icons{
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    width: 50px;
+    height: 50px;
+    color: #f8f8f8;
+}
+
+.newsletter p{
+    margin-left: 5%;
+    font-size: 25px;
+    text-align: left;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #11212D;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 50px;
+    background-color: #d3cfcf;
+    flex-wrap: wrap;
+}
+
+.column {
+    flex: 1;
+    margin: 10px;
+}
+
+.column h4 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column ul li {
+    margin: 5px 0;
+}
+
+.column ul li a {
+    text-decoration: none;
+    color: #333;
+}
+
+.column ul li a:hover {
+    text-decoration: underline;
+}
+
+.accredited {
+    margin-top: 10px;
+}
+
+.accredited a img {
+    width: 100px;
+}

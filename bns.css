@@ -1,0 +1,436 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Radio Canada Big", sans-serif;
+  list-style: none;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg-color: #f3f3f3;
+  --main-color: #11212d;
+  --text-color: #06141b;
+  --second-color: #181e22;
+  --other-color: #4a5c6a;
+  --big-font: 5rem;
+  --hz-font: 2.3rem;
+}
+
+body {
+  color: var(--text-color);
+  background: var(--bg-color);
+}
+
+.navbar a {
+  color: var(--text-color);
+  font-size: 15px;
+  font-weight: 400;
+  margin: 10px 22px;
+  transition: all 0.5s ease;
+  display: flex;
+}
+.navbar a:hover {
+  color: #06141b;
+}
+
+.h-icons {
+  display: flex;
+  padding-right: 3%;
+  cursor: pointer;
+}
+
+.h-icons i {
+  font-size: 25px;
+  color: var(--text-color);
+  margin-left: 20px;
+  transition: all 0.5s ease;
+  text-decoration: none;
+}
+.h-icons i:hover {
+  transform: translateY(-4px);
+  color: var(--main-color);
+}
+.h-icons a {
+  text-decoration: none;
+}
+
+/*Message*/
+#messagingContainer {
+  position: fixed;
+  bottom: 0;
+  right: 20px;
+  width: 300px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+#messages {
+  max-height: 200px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+
+#messageInput {
+  width: calc(100% - 60px);
+  padding: 5px;
+  margin-right: 5px;
+}
+/*Message*/
+
+.carousel-item img {
+  height: 80%;
+  object-fit: cover;
+}
+
+.img-text {
+  margin-top: 5%;
+  text-align: center;
+}
+
+.img-text h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #06141b; /* Change to your desired font color */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); /* Adds shadow */
+}
+
+.card-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  display: flex;
+  margin: 0 2rem;
+  margin-left: 12%;
+  margin-right: 10%;
+  margin-top: 5%;
+}
+
+.card {
+  flex: 1 1 10rem;
+}
+
+.about-us {
+  margin-top: 15%;
+}
+
+.info-table ul {
+  margin-top: 35%;
+}
+
+.info-table ul h2 {
+  font-weight: 400;
+  font-style: bold;
+  font-size: 3rem;
+  text-shadow: 2px 2px 4px rgba(39, 52, 77, 0.3); /* Adds shadow */
+  margin-right: 10%;
+}
+
+.left-image img {
+  height: 60%;
+  margin-left: 30%;
+  box-shadow: 0 0 10px 5px rgba(229, 231, 238, 0.904);
+  background-color: rgba(153, 197, 218, 0.678);
+  background-blend-mode: lighten;
+}
+
+.card-container a {
+  background-color: #06141b; /* Set button background color */
+  color: white; /* Set button text color */
+  padding: 10px 20px; /* Adjust padding as needed */
+  border: none; /* Remove button border */
+  border-radius: 5px; /* Apply rounded corners to button */
+  cursor: pointer; /* Change cursor to pointer on hover */
+}
+
+.card-container a:hover {
+  background-color: #4a5c6a;
+}
+
+.footer {
+  background-color: #06141b; /* Set the background color */
+  color: #fff; /* Set the text color */
+  padding: 20px; /* Add padding for spacing */
+  text-align: center; /* Align text to the center */
+}
+.nav-item {
+  position: relative;
+  display: inline;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  z-index: 1;
+}
+
+.nav-item:hover .dropdown-content {
+  display: inline;
+}
+
+.dropdown-content a:hover {
+  background-color: #7fc9eb;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #7fc9eb;
+}
+
+/* Sell*/
+
+.carousel-img img {
+  background-size: cover; /* Ensures the image covers the container */
+  background-position: center; /* Centers the image within the container */
+  height: 400px; /* Set the desired height */
+  width: 100%; /* Ensures the container spans the full width of its parent */
+  display: flex;
+  object-fit: cover;
+}
+.fun-facts {
+  text-align: center;
+  margin-top: 125px;
+}
+
+.fun-facts .counter {
+  background-color: #dce3e9;
+  position: relative;
+  border-radius: 10px;
+  width: 270px;
+  padding: 20px 0px;
+  display: inline-block;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.fun-facts .counter h2,
+.fun-facts .counter p {
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.fun-facts .counter p {
+  text-align: left;
+  font-size: 16px;
+  color: #1e1e1e;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.fun-facts .counter:after {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-color: #1f6b91;
+  border-radius: 50%;
+  content: "";
+  right: -25px;
+  top: -25px;
+}
+.counter a {
+  font-family: "Radio Canada Big", sans-serif;
+}
+.fun-facts .counter h2 {
+  margin-right: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/**/
+.container-sell {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  background-color: #f4f5fa;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-top: 10%;
+}
+
+.form-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  margin-left: 5%;
+}
+
+.leftform {
+  width: 50%;
+}
+
+.rightform {
+  width: 50%;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  text-align: left;
+  font-family: "DM Sans", sans-serif;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.uploadButton {
+  padding: 10px;
+  background-color: #11212d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%; /* This will make the button take the full width of its container */
+  text-align: center; /* Center the text inside the button */
+}
+
+.uploadButton:hover {
+  background-color: #84a3bb;
+}
+
+/* Sell*/
+
+/*Buy*/
+.container-buy {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  background-color: #f2f3f5;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 5%;
+}
+
+.container-buy p {
+  text-align: center;
+  color: #666;
+}
+
+.search-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.by-make-model,
+.by-body-style {
+  width: 48%;
+}
+
+.container-buy h2 {
+  font-size: 1.2em;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form select,
+form input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.price-range {
+  display: flex;
+  justify-content: space-between;
+}
+
+.price-range input {
+  width: 48%;
+}
+
+
+
+.body-style-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.body-style-options a {
+  width: 48%;
+  margin-bottom: 10px;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.body-style-options a:hover {
+  background-color: #f0f0f0;
+}
+/*Buy*/
+
+/*Search button*/
+.body-style-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.body-style-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100px;
+  padding: 10px;
+  border: 1px solid #eaeef0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(4, 8, 51, 0.993);
+  transition: transform 0.2s;
+}
+
+.body-style-card img {
+  width: 80px;
+  height: auto;
+}
+
+.body-style-card:hover {
+  transform: scale(1.05);
+}
+
+.body-style-card a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.body-style-card.active {
+  border-color: #007bff;
+  box-shadow: 0 2px 10px rgba(0, 123, 255, 0.3);
+  background-color: #98b5cc;
+}
+

@@ -1,0 +1,2 @@
+Syempre lagay mo muna sa htdocs, then irun mo yung MySQL mo tsaka apache tapos yung sql na file is iimport mo sa phpMyAdmin, if hindi import eh copy paste mo nalang mga code ron
+then yon na
